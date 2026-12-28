@@ -1,5 +1,7 @@
 # SonicBoost Pro 1.0.0 (Chrome 116+)
 
+A sound booster for the speakers as a Chrome extension.
+
 ## Install
 1. Unzip. 2. Open chrome://extensions. 3. Turn on Developer mode. 4. Load unpacked, select the SonicBoost-Pro folder.
 Click the icon on a tab that is playing audio, then Enable boost. Shortcuts: chrome://extensions/shortcuts.
