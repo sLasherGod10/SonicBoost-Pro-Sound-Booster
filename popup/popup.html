@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>SonicBoost Pro</title><link rel="stylesheet" href="popup.css"></head><body>
+<header><img src="../assets/icons/32.png" alt=""><h1>SonicBoost Pro</h1><span id="status">Off</span></header>
+<div id="dial" role="slider" tabindex="0" aria-label="Volume" aria-valuemin="0"><div><b id="pct">100%</b><small id="site"></small></div></div>
+<input id="slider" type="range" min="0" max="600" aria-label="Volume slider">
+<div id="presets" class="row"></div>
+<div class="row"><button id="power">Enable boost</button><button id="mute">Mute</button><button id="reset">Reset</button></div>
+<p id="warn" hidden>Above 300% can distort audio and may harm hearing or speakers. <button id="allow">Allow high boost</button></p>
+<p id="msg" role="alert"></p>
+<div id="modes"></div>
+<p id="desc"></p>
+<details><summary>Equalizer</summary><div id="eq"></div><div class="row"><button id="saveEq">Save as Custom</button><button id="flat">Flatten</button></div></details>
+<details><summary>Sound and safety</summary>
+<label>Peak protection<input type="checkbox" id="protect"></label>
+<label>Safe Playback Mode (volume only)<input type="checkbox" id="safe"></label>
+<label>Mono<input type="checkbox" id="mono"></label>
+<label>Balance, left to right<input type="range" id="balance" min="-1" max="1" step="0.1"></label>
+<label>Maximum boost<select id="maxBoost"><option>200</option><option>300</option><option>400</option><option>500</option><option>600</option></select></label>
+<label>Remember settings per website<input type="checkbox" id="profiles"></label></details>
+<details open><summary>Tab mixer</summary><div id="mixer"></div><button id="stopAll">Stop all boosting</button></details>
+<footer>Version 1.0.0. Audio stays on this device.</footer>
+<script src="popup.js"></script></body></html>

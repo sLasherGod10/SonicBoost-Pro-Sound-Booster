@@ -1,0 +1,24 @@
+:root{color-scheme:dark;--v:#8B5CF6;--c:#22D3EE;--line:#ffffff17;--dim:#9696A8}
+*{box-sizing:border-box}
+body{width:390px;max-height:600px;margin:0;padding:16px;background:#08080D;color:#F5F5F7;font:13px system-ui,sans-serif}
+header,.row,label,.tab{display:flex;align-items:center;gap:8px}
+h1{font-size:16px;margin:0;flex:1}header img{width:28px}
+#status{color:var(--dim)}#status.on{color:#34D399}
+#dial{--p:60deg;width:184px;height:184px;margin:16px auto;border-radius:50%;display:grid;place-items:center;cursor:pointer;touch-action:none;
+ background:conic-gradient(from 210deg,var(--v),#C084FC var(--p),#1b1b26 var(--p) 300deg,transparent 300deg);box-shadow:0 0 var(--glow,10px) #8B5CF655;transition:box-shadow .3s}
+#dial>div{width:160px;height:160px;border-radius:50%;background:#101018;display:flex;flex-direction:column;justify-content:center;align-items:center}
+#pct{font-size:40px;font-variant-numeric:tabular-nums}small,#desc,footer{color:var(--dim)}
+input[type=range]{width:100%;accent-color:var(--v)}
+.row{margin:8px 0;flex-wrap:wrap}.row button{flex:1}
+button,select{background:#ffffff0d;border:1px solid var(--line);border-radius:9px;color:inherit;padding:7px 8px;font:inherit;cursor:pointer}
+select{background:#101018}
+button:hover{border-color:var(--v)}button:active{transform:scale(.96)}button[aria-pressed=true]{background:var(--v);border-color:#C084FC}
+:focus-visible{outline:2px solid var(--c);outline-offset:2px}
+#modes{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px}#modes button{flex:0 0 82px}#modes span{display:block;font-size:20px}
+details{border:1px solid var(--line);background:#ffffff0a;border-radius:12px;padding:10px;margin:8px 0}summary{cursor:pointer}
+label{justify-content:space-between;margin:9px 0}label input[type=range]{width:45%}
+#eq{display:grid;grid-template-columns:repeat(10,1fr);text-align:center;font-size:10px;margin-top:8px}
+#eq input{writing-mode:vertical-lr;direction:rtl;width:20px;height:100px}
+.tab{margin:8px 0}.tab button:first-child{flex:1;text-align:left;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#warn{color:#FBBF24}#msg{color:#F87171}#msg:empty{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}

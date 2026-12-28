@@ -1,0 +1,10 @@
+{"manifest_version":3,"name":"SonicBoost Pro","version":"1.0.0","description":"Boost tab audio up to 600%, processed locally.","minimum_chrome_version":"116",
+"permissions":["tabCapture","offscreen","storage","activeTab"],
+"background":{"service_worker":"background/service-worker.js"},
+"action":{"default_popup":"popup/popup.html","default_icon":{"16":"assets/icons/16.png","32":"assets/icons/32.png"}},
+"icons":{"16":"assets/icons/16.png","32":"assets/icons/32.png","48":"assets/icons/48.png","128":"assets/icons/128.png"},
+"commands":{
+"up":{"suggested_key":{"default":"Alt+Shift+Up"},"description":"Volume up 10%"},
+"down":{"suggested_key":{"default":"Alt+Shift+Down"},"description":"Volume down 10%"},
+"mute":{"suggested_key":{"default":"Alt+Shift+M"},"description":"Mute or unmute"},
+"reset":{"suggested_key":{"default":"Alt+Shift+0"},"description":"Reset to 100%"}}}
